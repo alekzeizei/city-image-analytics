@@ -1,0 +1,7 @@
+# POI Collector — зависимости
+overpy>=0.7          # Overpass API (OSM)
+geopandas>=0.14      # геопространственные данные + GPKG
+shapely>=2.0         # геометрия
+pandas>=2.0
+requests>=2.31       # HTTP (2ГИС)
+pyogrio>=0.7         # быстрый GPKG-драйвер (опционально, ускоряет geopandas)
